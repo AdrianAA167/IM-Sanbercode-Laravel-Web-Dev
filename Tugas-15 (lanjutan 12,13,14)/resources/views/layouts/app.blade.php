@@ -51,6 +51,18 @@
                 <span class="hide-menu">Form Input</span>
               </a>
             </li>
+            <li class="nav-small-cap">
+              <i class="ti ti-dots nav-small-cap-icon fs-6"></i>
+              <span class="hide-menu">Master Data</span>
+            </li>
+            <li class="sidebar-item">
+              <a class="sidebar-link {{ request()->routeIs('category.*') ? 'active' : '' }}" href="{{ route('category.index') }}" aria-expanded="false">
+                <span>
+                  <iconify-icon icon="solar:folder-bold-duotone" class="fs-6"></iconify-icon>
+                </span>
+                <span class="hide-menu">Category</span>
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
