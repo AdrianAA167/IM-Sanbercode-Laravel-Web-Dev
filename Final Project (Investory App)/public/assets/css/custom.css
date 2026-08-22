@@ -1,0 +1,283 @@
+/* ==========================================================
+   Investory App theme
+   Light  = Warm Editorial
+   Dark   = Midnight Cream
+   Menimpa variabel Bootstrap 5.3, mendukung data-bs-theme
+   ========================================================== */
+
+:root,
+[data-bs-theme="light"] {
+  --ie-bg-page: #FFFDF9;
+  --ie-bg-surface: #FFFFFF;
+  --ie-bg-muted: #F5EEE0;
+  --ie-bg-sidebar: #FAF6EF;
+  --ie-bg-header: #FFFDF9;
+  --ie-border: #EEE6D8;
+  --ie-text-primary: #2E2418;
+  --ie-text-secondary: #6B5D4C;
+  --ie-text-muted: #8A7A63;
+  --ie-accent: #F0997B;
+  --ie-accent-text: #4A1B0C;
+  --ie-accent-strong: #C05A2E;
+  --ie-danger-bg: #FBEAF0;
+  --ie-danger-text: #993556;
+
+  --bs-body-bg: var(--ie-bg-page);
+  --bs-body-color: var(--ie-text-primary);
+  --bs-border-color: var(--ie-border);
+  --bs-card-bg: var(--ie-bg-surface);
+  --bs-card-border-color: var(--ie-border);
+  --bs-primary: var(--ie-accent-strong);
+  --bs-primary-rgb: 192, 90, 46;
+}
+
+[data-bs-theme="dark"] {
+  --ie-bg-page: #1B1C21;
+  --ie-bg-surface: #22242B;
+  --ie-bg-muted: #2A2C33;
+  --ie-bg-sidebar: #15161A;
+  --ie-bg-header: #15161A;
+  --ie-border: #2A2C33;
+  --ie-text-primary: #EDEAE2;
+  --ie-text-secondary: #B7BAC4;
+  --ie-text-muted: #9A9DA8;
+  --ie-accent: #D9A679;
+  --ie-accent-text: #241A0E;
+  --ie-accent-strong: #D9A679;
+  --ie-danger-bg: #3A2530;
+  --ie-danger-text: #E7A9BE;
+
+  --bs-body-bg: var(--ie-bg-page);
+  --bs-body-color: var(--ie-text-primary);
+  --bs-border-color: var(--ie-border);
+  --bs-card-bg: var(--ie-bg-surface);
+  --bs-card-border-color: var(--ie-border);
+  --bs-primary: var(--ie-accent-strong);
+  --bs-primary-rgb: 217, 166, 121;
+}
+
+/* ---- Fix layering: pastikan SEMUA lapisan halaman ikut satu warna ---- */
+html,
+body,
+.page-wrapper,
+.body-wrapper,
+.container-fluid {
+  background: var(--ie-bg-page) !important;
+  color: var(--ie-text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--ie-text-primary);
+}
+
+.text-muted {
+  color: var(--ie-text-muted) !important;
+}
+
+.card {
+  background: var(--ie-bg-surface);
+  border-color: var(--ie-border);
+  border-radius: 14px;
+}
+
+.left-sidebar {
+  background: var(--ie-bg-sidebar) !important;
+  border-right: 0.5px solid var(--ie-border);
+}
+
+.app-header {
+  background: var(--ie-bg-header) !important;
+  border-bottom: 0.5px solid var(--ie-border);
+}
+
+.sidebar-link {
+  color: var(--ie-text-secondary) !important;
+  border-radius: 10px;
+}
+
+.sidebar-link.active,
+.sidebar-link:hover {
+  background: var(--ie-bg-muted) !important;
+  color: var(--ie-accent-strong) !important;
+}
+
+.btn-primary {
+  background: var(--ie-accent) !important;
+  border-color: var(--ie-accent) !important;
+  color: var(--ie-accent-text) !important;
+}
+
+.btn-primary:hover {
+  background: var(--ie-accent-strong) !important;
+  border-color: var(--ie-accent-strong) !important;
+}
+
+.btn-secondary {
+  background: transparent !important;
+  border-color: var(--ie-border) !important;
+  color: var(--ie-text-secondary) !important;
+}
+
+.btn-info {
+  background: var(--ie-bg-muted) !important;
+  border-color: var(--ie-border) !important;
+  color: var(--ie-text-primary) !important;
+}
+
+.btn-danger {
+  background: var(--ie-danger-bg) !important;
+  border-color: var(--ie-danger-bg) !important;
+  color: var(--ie-danger-text) !important;
+}
+
+.table {
+  color: var(--ie-text-primary);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--ie-border);
+}
+
+.table thead th {
+  color: var(--ie-text-muted);
+  font-weight: 500;
+  font-size: 12.5px;
+  border-bottom-color: var(--ie-border);
+}
+
+.form-control,
+.form-select {
+  background: var(--ie-bg-surface);
+  border-color: var(--ie-border);
+  color: var(--ie-text-primary);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: var(--ie-bg-surface);
+  border-color: var(--ie-accent);
+  color: var(--ie-text-primary);
+  box-shadow: 0 0 0 3px rgba(217, 166, 121, 0.2);
+}
+
+.badge.bg-primary {
+  background: var(--ie-bg-muted) !important;
+  color: var(--ie-accent-strong) !important;
+}
+
+.badge.bg-danger {
+  background: var(--ie-danger-bg) !important;
+  color: var(--ie-danger-text) !important;
+}
+
+.alert-success {
+  background: var(--ie-bg-muted);
+  border-color: var(--ie-border);
+  color: var(--ie-accent-strong);
+}
+
+.alert-danger {
+  background: var(--ie-danger-bg);
+  border-color: var(--ie-danger-bg);
+  color: var(--ie-danger-text);
+}
+
+/* Toggle dark/light mode - pill switch ala iOS */
+.theme-toggle {
+  width: 40px;
+  height: 22px;
+  border-radius: 20px;
+  background: var(--ie-bg-muted);
+  border: 0.5px solid var(--ie-border);
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.theme-toggle .theme-toggle-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ie-accent);
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.15s ease;
+}
+
+[data-bs-theme="dark"] .theme-toggle .theme-toggle-dot {
+  left: 20px;
+}
+
+/* Profile view/edit mode toggle */
+.profile-field-view {
+  padding: 8px 0;
+  border-bottom: 0.5px solid var(--ie-border);
+  font-size: 14px;
+}
+
+.profile-field-view .label {
+  color: var(--ie-text-muted);
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+/* Dashboard hero banner */
+.ie-hero-banner {
+  background: var(--ie-bg-surface);
+  border-radius: 16px;
+  padding: 1.4rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.ie-hero-banner::after {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--ie-bg-muted);
+  opacity: 0.6;
+}
+
+.ie-hero-banner .ie-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Dashboard stat card */
+.ie-stat-card {
+  background: var(--ie-bg-surface);
+  border-radius: 12px;
+  padding: 14px;
+  text-decoration: none;
+  display: block;
+  transition: transform 0.15s ease;
+}
+
+.ie-stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.ie-stat-icon {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.ie-stat-number {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ie-text-primary);
+}
+
+.ie-stat-number.accent {
+  color: var(--ie-accent-strong);
+}
+
+.ie-stat-label {
+  font-size: 12px;
+  color: var(--ie-text-muted);
+}
